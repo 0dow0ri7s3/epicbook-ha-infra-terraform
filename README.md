@@ -9,6 +9,8 @@ independently.
 
 ---
 
+> 📄 [Read the one-page case study](docs/CASE_STUDY.md) · [PDF version](docs/epicbook-case-study.pdf)
+
 ## The problem
 
 A typical single-instance deployment puts the web server, the application and the
