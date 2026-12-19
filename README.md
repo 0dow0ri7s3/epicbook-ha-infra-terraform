@@ -9,7 +9,7 @@ independently.
 
 ---
 
-> 📄 [Read the one-page case study](docs/CASE_STUDY.md) · [PDF version](docs/epicbook-case-study.pdf)
+> 📄 [Read the one-page case study](docs/epicbook-CASE_STUDY.md) · [PDF version](docs/epicbook-case-study.pdf)
 
 ## The problem
 
